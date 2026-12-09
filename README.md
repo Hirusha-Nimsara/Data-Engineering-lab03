@@ -62,3 +62,16 @@ PostgreSQL and dbt.
 - dbt
 - uv
 - Git and GitHub
+
+
+## Final Verification - Submission 02
+
+- Python unit tests: 9 passed.
+- dbt build: 17 passed, 0 errors.
+- Final taxi trips: 6.
+- Final fare amount: 103.00.
+- All three months return SKIP on rerun.
+- Raw, fact and report totals reconcile.
+- CDC rollback and replay verified.
+- Final CDC checkpoint: 6.
+- Source and target customer records match.
